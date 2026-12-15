@@ -1,0 +1,15 @@
+# TinyOS build artifacts
+build/
+*.o
+*.exe
+*.ihex
+*.srec
+*.elf
+*.out
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
